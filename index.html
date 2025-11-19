@@ -8,12 +8,12 @@
 </head>
 <body>
   <div class="container">
-    <header class="fade-in-down">
+    <header class="fade-in-down professional-header">
       <div class="brand">
         <div class="logo pulse">MM</div>
         <div>
           <div class="shop-name">Mubarak Mobile Centre</div>
-          <div class="tagline">Mobiles • Accessories • Services</div>
+          <div class="tagline">Mobiles • Accessories • Trade-ins</div>
         </div>
       </div>
       <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">☰</button>
@@ -21,69 +21,206 @@
         <a href="#home">Home</a>
         <a href="#mobiles">Mobiles</a>
         <a href="#accessories">Accessories</a>
-        <a href="#offers">Offers</a>
+        <a href="#services">Services</a>
         <a href="#reviews">Reviews</a>
-        <a href="#contact">Contact</a>
+        <a href="#order">Order Now</a>
       </nav>
-      <a class="cta bounce-hover" href="#contact">Contact Us</a>
+      <a class="cta bounce-hover" href="#order">Book on WhatsApp</a>
     </header>
 
     <section id="home" class="hero slide-in-left">
-      <div class="hero-text">
-        <h1 class="fade-in-up">Welcome to Mubarak Mobile Centre</h1>
-        <p class="fade-in-up delay-1">Your trusted shop for latest smartphones, accessories and repair services.</p>
-        <a class="cta fade-in-up delay-2 bounce-hover" href="#mobiles">View Mobiles</a>
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-pill">Trusted by 1200+ Customers</p>
+          <h1 class="fade-in-up">Latest mobiles with instant WhatsApp booking</h1>
+          <p class="fade-in-up delay-1">Premium mobiles, branded accessories, smart trade-in and expert repair services—everything in one store.</p>
+          <div class="hero-actions fade-in-up delay-2">
+            <a class="cta bounce-hover" href="#mobiles">See Mobiles</a>
+            <button class="ghost-btn" onclick="scrollToOrder()">Place Order</button>
+          </div>
+          <div class="hero-stats fade-in-up delay-3">
+            <div>
+              <div class="stat-value">30+ </div>
+              <span class="stat-label">Hot Deals Daily</span>
+            </div>
+            <div>
+              <div class="stat-value">15min</div>
+              <span class="stat-label">Avg. Response</span>
+            </div>
+            <div>
+              <div class="stat-value">4.9 ★</div>
+              <span class="stat-label">Google Rating</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="javad-removebg-preview.png" class="hero-img slide-in-right" alt="Latest smartphones" />
+          <div class="floating-card">
+            <span>⚡ Same Day Delivery</span>
+            <span>📦 Cash on Delivery</span>
+            <span>🛠️ Official Warranty</span>
+          </div>
+        </div>
       </div>
-      <img src="javad-removebg-preview.png" class="hero-img slide-in-right" />
+    </section>
+
+    <section class="trust-strip">
+      <div>✔ Official PTA Mobiles</div>
+      <div>✔ Easy Instalments</div>
+      <div>✔ Instant WhatsApp Support</div>
+      <div>✔ Trade-in & Repairs</div>
     </section>
 
     <section id="mobiles" class="card fade-in-up">
-      <h2>Latest Mobiles</h2>
-      <div class="product-grid">
-        <div class="product scale-in">
-          <img src="samsung24.jpeg" />
-          <h3>Samsung S24</h3>
-          <p>Rs 245,000</p>
-          <button class="add-cart">Add to Cart</button>
+      <div class="section-heading">
+        <div>
+          <p class="section-eyebrow">Best Sellers</p>
+          <h2>Latest flagship & mid-range mobiles</h2>
         </div>
-        <div class="product scale-in delay-1">
-          <img src="iphone15.jpg" />
+        <div class="section-tabs">
+          <button class="tab active">All</button>
+          <button class="tab">Flagship</button>
+          <button class="tab">Mid-range</button>
+          <button class="tab">Budget</button>
+        </div>
+      </div>
+      <div class="product-grid">
+        <div class="product scale-in" data-product="Samsung S24 Ultra" data-price="Rs 245,000">
+          <div class="badge">Hot Deal</div>
+          <img src="samsung24.jpeg" alt="Samsung S24" />
+          <h3>Samsung S24 Ultra</h3>
+          <p>Rs 245,000</p>
+          <ul class="product-features">
+            <li>12GB | 512GB</li>
+            <li>PTA Approved</li>
+            <li>1 Year Warranty</li>
+          </ul>
+          <button class="add-cart">Order on WhatsApp</button>
+        </div>
+        <div class="product scale-in delay-1" data-product="iPhone 15 Pro" data-price="Rs 395,000">
+          <div class="badge badge-gold">Best Seller</div>
+          <img src="iphone15.jpg" alt="iPhone 15 Pro" />
           <h3>iPhone 15 Pro</h3>
           <p>Rs 395,000</p>
-          <button class="add-cart">Add to Cart</button>
+          <ul class="product-features">
+            <li>128GB | Natural Titanium</li>
+            <li>FaceTime Enabled</li>
+            <li>Apple Warranty</li>
+          </ul>
+          <button class="add-cart">Order on WhatsApp</button>
         </div>
-        <div class="product scale-in delay-2">
-          <img src="vivo30.jpeg" />
+        <div class="product scale-in delay-2" data-product="Vivo V30" data-price="Rs 125,000">
+          <div class="badge badge-blue">New Arrival</div>
+          <img src="vivo30.jpeg" alt="Vivo V30" />
           <h3>Vivo V30</h3>
           <p>Rs 125,000</p>
-          <button class="add-cart">Add to Cart</button>
+          <ul class="product-features">
+            <li>12GB | 256GB</li>
+            <li>120 Hz AMOLED</li>
+            <li>20W FlashCharge</li>
+          </ul>
+          <button class="add-cart">Order on WhatsApp</button>
         </div>
       </div>
     </section>
 
-    <section id="accessories" class="card fade-in-up">
-      <h2>Accessories</h2>
-      <div class="scroll-row">
-        <div class="scroll-item slide-in-left"><img src="handfree.webp" /><p>Handsfree</p></div>
-        <div class="scroll-item slide-in-left delay-1"><img src="charger.jpg" /><p>Charger</p></div>
-        <div class="scroll-item slide-in-left delay-2"><img src="covers.webp" /><p>Covers</p></div>
-        <div class="scroll-item slide-in-left delay-3"><img src="cables.webp" /><p>Cables</p></div>
+    <section class="card offer-strip fade-in-up" id="offers">
+      <div>
+        <p class="section-eyebrow">Limited Offers</p>
+        <h2>Today’s flash sale on popular models</h2>
+        <p>Reserve on WhatsApp now and pick from store or opt for delivery.</p>
       </div>
-    </section>
-
-    <section id="offers" class="card fade-in-up">
-      <h2>Today's Offers</h2>
       <ul class="offers-list">
-        <li class="slide-in-right">Samsung A34 – Rs 10,000 OFF</li>
-        <li class="slide-in-right delay-1">iPhone 14 – Rs 15,000 OFF</li>
-        <li class="slide-in-right delay-2">Oppo A17 – Rs 5,000 OFF</li>
+        <li>Samsung A34 – Rs 10,000 OFF + Free Cover</li>
+        <li>iPhone 14 – Rs 15,000 OFF (Box Pack)</li>
+        <li>Oppo A17 – Rs 5,000 OFF + Glass</li>
       </ul>
     </section>
 
-    <section id="reviews" class="card fade-in-up">
-      <h2>Customer Reviews</h2>
-      <div class="reviews-grid">
-        <div class="review-card scale-in">
+    <section id="accessories" class="card fade-in-up accessories-section">
+      <div class="section-heading">
+        <div>
+          <p class="section-eyebrow">Accessories & Essentials</p>
+          <h2>Bundle authentic accessories with your order</h2>
+        </div>
+        <a href="#order" class="text-link">Add to Order →</a>
+      </div>
+      <div class="accessories-marquee">
+        <div class="marquee-track">
+          <div class="marquee-item">
+            <img src="handfree.webp" alt="Handsfree" />
+            <p>Original Handsfree</p>
+          </div>
+          <div class="marquee-item">
+            <img src="charger.jpg" alt="Fast Charger" />
+            <p>Fast Chargers</p>
+          </div>
+          <div class="marquee-item">
+            <img src="covers.webp" alt="Premium Covers" />
+            <p>Premium Covers</p>
+          </div>
+          <div class="marquee-item">
+            <img src="cables.webp" alt="Type-C Cables" />
+            <p>Type-C Cables</p>
+          </div>
+          <div class="marquee-item">
+            <img src="handfree.webp" alt="Handsfree" />
+            <p>Original Handsfree</p>
+          </div>
+          <div class="marquee-item">
+            <img src="charger.jpg" alt="Fast Charger" />
+            <p>Fast Chargers</p>
+          </div>
+          <div class="marquee-item">
+            <img src="covers.webp" alt="Premium Covers" />
+            <p>Premium Covers</p>
+          </div>
+          <div class="marquee-item">
+            <img src="cables.webp" alt="Type-C Cables" />
+            <p>Type-C Cables</p>
+          </div>
+        </div>
+      </div>
+      <div class="marquee-hint">Line keeps moving with our latest stock 🔁</div>
+    </section>
+
+    <section id="services" class="card fade-in-up services">
+      <div>
+        <p class="section-eyebrow">Why choose us</p>
+        <h2>Professional services for every mobile need</h2>
+      </div>
+      <div class="services-grid">
+        <article>
+          <h3>📱 Trade-in Program</h3>
+          <p>Upgrade instantly by exchanging your current device at best market rates.</p>
+          <span>Same-day evaluation</span>
+        </article>
+        <article>
+          <h3>🛠️ Repair Lab</h3>
+          <p>PTA-approved technicians for board level repair, display replacement & battery swaps.</p>
+          <span>90-day repair warranty</span>
+        </article>
+        <article>
+          <h3>📦 Nationwide Delivery</h3>
+          <p>Secure packaging with insurance. Cash on delivery available in major cities.</p>
+          <span>24-48h delivery window</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="reviews" class="card fade-in-up reviews-highlight">
+      <div class="section-heading">
+        <div>
+          <p class="section-eyebrow">Happy Customers</p>
+          <h2>Live stories from Mubarak Mobile buyers</h2>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevReview" aria-label="Previous review">‹</button>
+          <button class="slider-btn" id="nextReview" aria-label="Next review">›</button>
+        </div>
+      </div>
+      <div class="reviews-slider">
+        <article class="review-slide active">
           <div class="review-header">
             <div class="review-avatar">AH</div>
             <div>
@@ -91,11 +228,10 @@
               <div class="review-stars">★★★★★</div>
             </div>
           </div>
-          <p class="review-text">"Best mobile shop in town! Got my iPhone 15 Pro from here. Excellent service and genuine products. Highly recommended!"</p>
+          <p class="review-text">“Best mobile shop in town! Got my iPhone 15 Pro from here. Excellent service and genuine products. Highly recommended!”</p>
           <div class="review-date">2 days ago</div>
-        </div>
-        
-        <div class="review-card scale-in delay-1">
+        </article>
+        <article class="review-slide">
           <div class="review-header">
             <div class="review-avatar">SK</div>
             <div>
@@ -103,11 +239,10 @@
               <div class="review-stars">★★★★★</div>
             </div>
           </div>
-          <p class="review-text">"Amazing experience! The staff is very helpful and prices are competitive. Bought Samsung S24 and it's working perfectly."</p>
+          <p class="review-text">“Amazing experience! Staff is very helpful and prices are competitive. Bought Samsung S24 and it's working perfectly.”</p>
           <div class="review-date">5 days ago</div>
-        </div>
-        
-        <div class="review-card scale-in delay-2">
+        </article>
+        <article class="review-slide">
           <div class="review-header">
             <div class="review-avatar">MR</div>
             <div>
@@ -115,11 +250,27 @@
               <div class="review-stars">★★★★★</div>
             </div>
           </div>
-          <p class="review-text">"Fast delivery and great customer support. Got my phone repaired here too. Very professional service. Will come again!"</p>
+          <p class="review-text">“Fast delivery and great customer support. Got my phone repaired here too. Very professional service. Will come again!”</p>
           <div class="review-date">1 week ago</div>
+        </article>
+      </div>
+      <div class="slider-indicators">
+        <span class="indicator active" data-index="0"></span>
+        <span class="indicator" data-index="1"></span>
+        <span class="indicator" data-index="2"></span>
+      </div>
+    </section>
+
+    <section class="card fade-in-up reviews-grid-section">
+      <div class="section-heading">
+        <div>
+          <p class="section-eyebrow">Community love</p>
+          <h2>More verified 5-star reviews</h2>
         </div>
-        
-        <div class="review-card scale-in delay-3">
+        <p class="text-link">4.9 ★ avg. on Google & WhatsApp</p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card scale-in">
           <div class="review-header">
             <div class="review-avatar">FA</div>
             <div>
@@ -130,8 +281,7 @@
           <p class="review-text">"Best prices in the market! Got Vivo V30 with amazing discount. The owner is very honest and provides genuine warranty."</p>
           <div class="review-date">2 weeks ago</div>
         </div>
-        
-        <div class="review-card scale-in delay-4">
+        <div class="review-card scale-in delay-1">
           <div class="review-header">
             <div class="review-avatar">ZA</div>
             <div>
@@ -142,8 +292,7 @@
           <p class="review-text">"Excellent shop! Bought multiple accessories and all are original. Great collection of mobile covers and chargers."</p>
           <div class="review-date">3 weeks ago</div>
         </div>
-        
-        <div class="review-card scale-in delay-5">
+        <div class="review-card scale-in delay-2">
           <div class="review-header">
             <div class="review-avatar">MA</div>
             <div>
@@ -157,11 +306,84 @@
       </div>
     </section>
 
+    <section id="order" class="card fade-in-up order-section">
+      <div class="section-heading">
+        <div>
+          <p class="section-eyebrow">Lightning order desk</p>
+          <h2>Place your order & get confirmation on WhatsApp</h2>
+          <p>Fill the form and we will reply instantly from our business WhatsApp number.</p>
+        </div>
+        <div class="order-highlight">
+          <span>✅ WhatsApp Verified Business</span>
+          <span>🧾 Digital Invoice</span>
+          <span>🚚 Cash on Delivery</span>
+        </div>
+      </div>
+      <form id="orderForm" class="order-form">
+        <div class="form-group">
+          <label for="customerName">Full Name</label>
+          <input type="text" id="customerName" placeholder="Ahmed Khan" required>
+        </div>
+        <div class="form-group">
+          <label for="customerPhone">Phone / WhatsApp</label>
+          <input type="tel" id="customerPhone" placeholder="03XX-XXXXXXX" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="productSelect">Select Product</label>
+            <select id="productSelect" required>
+              <option value="">Choose Product</option>
+              <option value="Samsung S24 Ultra">Samsung S24 Ultra</option>
+              <option value="iPhone 15 Pro">iPhone 15 Pro</option>
+              <option value="Vivo V30">Vivo V30</option>
+              <option value="Other Model">Custom Model</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" min="1" value="1" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="extras">Accessories / Extra Notes</label>
+          <textarea id="extras" rows="3" placeholder="Add cover, glass, trade-in, delivery city, etc."></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="cta">Submit & Open WhatsApp</button>
+          <span class="response-time">⏱ Avg. response 5-10 mins</span>
+        </div>
+        <div id="orderMessage" class="form-alert" role="alert" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section class="card fade-in-up store-info">
+      <div>
+        <p class="section-eyebrow">Visit us</p>
+        <h2>Showroom & Service Hours</h2>
+        <p>Near Noor Masjid Zubair Highness Lalliani Adda Kasur,G4</p>
+      </div>
+      <div class="store-grid">
+        <div>
+          <h3>Working Hours</h3>
+          <ul>
+            <li>Mon - Sat: 11:00 AM - 10:00 PM</li>
+            <li>Sunday: 2:00 PM - 8:00 PM</li>
+            <li>Instant WhatsApp support 24/7</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>Call: <a href="tel:+923344786482">0334-4786482</a></p>
+          <p>WhatsApp: <a href="https://wa.me/923344786482" target="_blank">Chat Now</a></p>
+        </div>
+      </div>
+    </section>
+
     <footer id="contact" class="fade-in-up">
       <div class="footer-content">
         <div class="footer-section">
           <h3>Quick Message</h3>
-          <p style="color: #6b7280; margin-bottom: 16px; font-size: 14px;">Send us a quick message directly on WhatsApp</p>
+          <p class="footer-subtext">Send us a quick message directly on WhatsApp</p>
           <form id="footerForm" class="footer-form">
             <input type="text" id="footerName" placeholder="Your Name" required />
             <textarea rows="3" id="footerMessage" placeholder="Your Message" required></textarea>
@@ -169,22 +391,22 @@
               <span>📱</span> Send via WhatsApp
             </button>
           </form>
-          <div id="footerMessageDiv" style="margin-top: 12px; padding: 10px; border-radius: 8px; display: none; font-size: 14px;"></div>
+          <div id="footerMessageDiv" class="footer-status"></div>
         </div>
         <div class="footer-section">
           <h3>Contact Info</h3>
           <div class="contact-info">
-            <p><strong>Phone:</strong> <a href="tel:+923265825731" class="footer-link">0326-5825731</a></p>
+            <p><strong>Phone:</strong> <a href="tel:+923344786482" class="footer-link">0334-4786482</a></p>
             <p><strong>WhatsApp:</strong> <a href="https://wa.me/923265825731" target="_blank" class="footer-link">Click to Chat</a></p>
           </div>
         </div>
         <div class="footer-section">
           <h3>Follow Us</h3>
           <div class="social-links">
-            <a href="https://wa.me/923265825731" target="_blank" class="social-link whatsapp-link">
+            <a href="https://wa.me/923344786482" target="_blank" class="social-link whatsapp-link">
               📱 WhatsApp
             </a>
-            <a href="tel:+923265825731" class="social-link phone-link">
+            <a href="tel:+923344786482" class="social-link phone-link">
               📞 Call Now
             </a>
           </div>
@@ -211,8 +433,11 @@
     });
 
     // WhatsApp Backend Integration
-    // Your WhatsApp Number: 03265825731 -> 923265825731
-    const WHATSAPP_NUMBER = '923265825731'; // Your WhatsApp number
+    const WHATSAPP_NUMBER = 923344786482; // format: 92xxxxxxxxxx
+
+    function scrollToOrder() {
+      document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+    }
 
     // Smooth scrolling for anchor links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -228,22 +453,118 @@
       });
     });
 
-    // Add to cart functionality
-    document.querySelectorAll('.add-cart').forEach(button => {
-      button.addEventListener('click', function() {
-        const productName = this.closest('.product').querySelector('h3').textContent;
-        const productPrice = this.closest('.product').querySelector('p').textContent;
-        
-        const cartMessage = `*Product Inquiry*\n\n` +
-          `*Product:* ${productName}\n` +
-          `*Price:* ${productPrice}\n\n` +
-          `I'm interested in this product. Please provide more details.`;
-        
-        const encodedCartMessage = encodeURIComponent(cartMessage);
-        const whatsappURL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedCartMessage}`;
-        
-        window.open(whatsappURL, '_blank');
+    function openWhatsAppWithMessage(message) {
+      const encoded = encodeURIComponent(message);
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`, '_blank');
+    }
+
+    // Review slider with auto motion
+    const slides = document.querySelectorAll('.review-slide');
+    const indicators = document.querySelectorAll('.indicator');
+    const prevBtn = document.getElementById('prevReview');
+    const nextBtn = document.getElementById('nextReview');
+    let currentSlide = 0;
+    let sliderInterval;
+
+    function activateSlide(index) {
+      slides.forEach((slide, i) => slide.classList.toggle('active', i === index));
+      indicators.forEach((dot, i) => dot.classList.toggle('active', i === index));
+      currentSlide = index;
+    }
+
+    function goToNextSlide() {
+      const next = (currentSlide + 1) % slides.length;
+      activateSlide(next);
+    }
+
+    function goToPrevSlide() {
+      const prev = (currentSlide - 1 + slides.length) % slides.length;
+      activateSlide(prev);
+    }
+
+    function startSlider() {
+      sliderInterval = setInterval(goToNextSlide, 5000);
+    }
+
+    function resetSlider() {
+      clearInterval(sliderInterval);
+      startSlider();
+    }
+
+    if (slides.length) {
+      activateSlide(0);
+      startSlider();
+
+      nextBtn.addEventListener('click', () => {
+        goToNextSlide();
+        resetSlider();
       });
+
+      prevBtn.addEventListener('click', () => {
+        goToPrevSlide();
+        resetSlider();
+      });
+
+      indicators.forEach(dot => {
+        dot.addEventListener('click', () => {
+          const index = Number(dot.dataset.index);
+          activateSlide(index);
+          resetSlider();
+        });
+      });
+    }
+
+    // Product CTA
+    document.querySelectorAll('.add-cart').forEach(button => {
+      button.addEventListener('click', function () {
+        const product = this.closest('.product');
+        const productName = product.dataset.product || product.querySelector('h3').textContent;
+        const productPrice = product.dataset.price || product.querySelector('p').textContent;
+
+        const cartMessage = `*Online Order Request*\n\n` +
+          `*Product:* ${productName}\n` +
+          `*Price:* ${productPrice}\n` +
+          `*Quantity:* 1\n\n` +
+          `Please confirm availability.`;
+
+        openWhatsAppWithMessage(cartMessage);
+      });
+    });
+
+    // Order Form
+    document.getElementById('orderForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const status = document.getElementById('orderMessage');
+
+      const name = document.getElementById('customerName').value.trim();
+      const phone = document.getElementById('customerPhone').value.trim();
+      const product = document.getElementById('productSelect').value;
+      const qty = document.getElementById('quantity').value;
+      const extras = document.getElementById('extras').value.trim() || 'No extra notes';
+
+      if (!name || !phone || !product || !qty) {
+        status.textContent = '⚠️ Please fill all required fields.';
+        status.className = 'form-alert error';
+        return;
+      }
+
+      const orderMessage = `*Website Order*\n\n` +
+        `*Customer:* ${name}\n` +
+        `*Contact:* ${phone}\n` +
+        `*Product:* ${product}\n` +
+        `*Quantity:* ${qty}\n` +
+        `*Extras:* ${extras}\n\n` +
+        `Please confirm availability & share payment/delivery details.`;
+
+      status.textContent = 'Opening WhatsApp...';
+      status.className = 'form-alert success';
+
+      setTimeout(() => openWhatsAppWithMessage(orderMessage), 400);
+      setTimeout(() => {
+        this.reset();
+        status.textContent = '';
+        status.className = 'form-alert';
+      }, 3000);
     });
 
     // Footer Form - Direct WhatsApp Message
